@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ong Shao Yong</title>
+<meta name="description" content="PhD student at NUS working on multi-agent systems for discovery and efficient LLM post-training.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;650;700&display=swap">
+<script>
+  document.documentElement.classList.add("js");
+  try { var t = localStorage.getItem("theme"); if (t) document.documentElement.setAttribute("data-theme", t); } catch (e) {}
+</script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="home">
+<div class="shell">
+  <aside class="sidebar" id="sidebar"></aside>
+  <main>
+    <section class="section" id="intro">
+      <h1 class="lede">Hi, I'm <em>Shao Yong</em>.</h1>
+      <div class="prose" id="bio" data-count="1"></div>
+      <div class="interest reveal" id="interest"></div>
+      <a class="more-link" href="about.html">More about me &rarr;</a>
+    </section>
+
+    <section class="section" id="news">
+      <h2>News</h2>
+      <ul class="timeline" id="news-list"></ul>
+    </section>
+
+    <section class="section" id="publications">
+      <h2>Recent publications <a class="more" href="research.html">All research &rarr;</a></h2>
+      <ul class="pub-compact" id="selected-pubs"></ul>
+    </section>
+    <footer>
+  <p id="updated"></p>
+</footer>
+    <noscript><p>This site uses JavaScript to display its content.</p></noscript>
+  </main>
+</div>
+<script src="assets/data.js"></script>
+<script src="assets/main.js"></script>
+</body>
+</html>

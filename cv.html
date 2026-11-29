@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CV | Ong Shao Yong</title>
+<meta name="description" content="Curriculum vitae of Ong Shao Yong.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;650;700&display=swap">
+<script>
+  document.documentElement.classList.add("js");
+  try { var t = localStorage.getItem("theme"); if (t) document.documentElement.setAttribute("data-theme", t); } catch (e) {}
+</script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="cv">
+<div class="shell">
+  <aside class="sidebar" id="sidebar"></aside>
+  <main>
+    <section class="section" id="cv">
+      <h1 class="page-title">Curriculum Vitae</h1>
+      <div class="cv-actions">
+        <a class="btn primary" href="files/Ong_Shao_Yong_CV.pdf" download>Download PDF</a>
+        <a class="btn" href="files/Ong_Shao_Yong_CV.pdf" target="_blank" rel="noopener">Open in new tab</a>
+      </div>
+      <object class="cv-embed" data="files/Ong_Shao_Yong_CV.pdf#navpanes=0&pagemode=none&view=FitH" type="application/pdf" aria-label="CV, PDF">
+        <div class="cv-fallback">Your browser can't display the PDF inline. Use the buttons above to open or download it.</div>
+      </object>
+    </section>
+
+    <section class="section" id="awards" style="margin-top:56px">
+      <h2>Awards</h2>
+      <ul class="plain-list awards" id="awards-list"></ul>
+    </section>
+    <footer>
+  <p id="updated"></p>
+</footer>
+    <noscript><p>This site uses JavaScript to display its content.</p></noscript>
+  </main>
+</div>
+<script src="assets/data.js"></script>
+<script src="assets/main.js"></script>
+</body>
+</html>
