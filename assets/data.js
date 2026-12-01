@@ -82,7 +82,6 @@ window.SITE = {
         "JoBS co-optimizes an LLM's training data and model configuration with Bayesian optimization. A scaling-law-inspired predictor, learned from short training runs, lets most of the budget go to search instead of full training runs.",
       links: [
         { label: "arXiv", url: "https://arxiv.org/abs/2602.08351" },
-        { label: "OpenReview", url: "https://openreview.net/forum?id=wnx1jHSGTn" },
         { label: "Code", url: "https://github.com/chenzhiliang94/BO-for-LLMs" },
       ],
       figure: "assets/fig-jobs.png",
